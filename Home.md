@@ -30,7 +30,7 @@ What a cool idea to control your robot car from a long distance? We created this
 | Battery pack   | 1     | 4x1.5V AA batteries for motors and sensors |
 | Power bank     | 1     | with 5V output for Pi and mbed |
 
-## Set-Up Guide
+## Hardware Setup Guide
 ### Connection Guide
 
 MBed Set-Up:
