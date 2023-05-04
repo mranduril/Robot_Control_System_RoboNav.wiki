@@ -47,7 +47,10 @@ Attach a camera to Rasberry PI 4. Ensure the Mbed is connected to PI via USB ser
 
 
 ## Software Configuration Guide
-### Setting up mbed
+### Setting up Mbed
+To set up the Mbed LPC1768, first connect it to your computer using a USB cable. The device should appear as a USB mass storage device on your computer. Next, create an account on the Mbed website ([os.mbed.com](https://os.mbed.com/)). Once you've created an account, you can access the Keil Studio Cloud. Import our project into the cloud compiler and download it to your Mbed.
+
+Make sure to double-check that the .bin file has been downloaded to your Mbed before unplugging the USB cable. Once you've confirmed that the file is present, unplug the USB cable and power the Mbed using an external power source, such as a power bank. With these steps completed, your Mbed LPC1768 should be ready for use.
 
 ### Setting up the Raspberry-Pi
 Make sure the Raspbian OS is installed in your Raspberry-Pi. You can access the Raspberry Pi by connecting it to a monitor via an HDMI cable, using [VNC viewer](https://www.realvnc.com/en/connect/download/viewer/), using ssh, or any other methods. To get the server to work, your Pi and the device you use to access the controller must be connected to the same network.
