@@ -87,7 +87,7 @@ All required code are in the [Mbed Code](https://github.com/H-Anduril/ECE4180_Sp
 ### On raspberry pi
 All required code are in the [pi](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/tree/main/pi) folder.
 
-## Summary and Future Direction
+## Achievements and Future Directions
 The following are achieved in this project:
 * Effective front and back collision detection
   * through LIDAR ToF and sonar sensors
