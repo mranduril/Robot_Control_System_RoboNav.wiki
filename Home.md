@@ -80,7 +80,7 @@ If any of the command throws error like `port already in use`, change `port` par
 
 ## Source Code
 ### On mbed
-All required code are in [Mbed Code](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/tree/main/Mbed%20Code) folder.
+All required code are in [Mbed Code](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/tree/main/Mbed%20Code) folder. You can use online Keil Studio to open the project.
 
 ### On raspberry pi
 Files include `camera_control.py`, `camera_server.py`, `robot_control.py`, `robot_server.py`, `webcamvideostream.py`, and the `static` and `template` folders in the [repo](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject).
