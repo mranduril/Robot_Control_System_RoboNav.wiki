@@ -37,4 +37,4 @@ Clone this repository to your working directory using `git clone https://github.
 
 Install required libraries by entering `sudo pip3 install picamera opencv-python numpy flask flask-session digitalio pyserial`
 
-Run `ifconfig` 
+Run `ifconfig` to look up the Pi's IP address. Since we are connecting through WIFI, look in the part labelled 'wlan'.
