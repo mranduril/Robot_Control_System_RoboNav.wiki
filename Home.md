@@ -36,7 +36,7 @@ Follow the schematic below to connect the electronics to the Mbed controller. No
 PI Set-Up:
 Attach a camera to Rasberry PI 4. Ensure the Mbed is connected to PI via USB serial port – this is the primary way for PI to control Mbed. Follow the instruction below for Rasberry PI set up on the software side. 
 #Schematic
-![Screenshot 2023-05-03 214313](https://user-images.githubusercontent.com/76977158/236091428-9d7a3c52-1583-4ebf-b311-9eac2123d202.png)
+![image](https://user-images.githubusercontent.com/76977158/236095342-4877f690-e5a0-46f3-82af-b5f8e9718a56.png)
 
 
 
