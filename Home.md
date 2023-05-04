@@ -33,7 +33,7 @@ What a cool idea to control your robot car from a long distance? We created this
 
 MBed Set-Up:
 
-Follow the schematic below to connect the electronics to the Mbed controller. Note that the SONAR sensor is used for back detection and the ToF LIDAR sensor for the front. The microcontroller is connected to the H-Bridge, which is then used to control two DC motors. 
+Follow the schematic below to connect the electronics to the Mbed controller. Note that the [SONAR sensor](https://os.mbed.com/users/4180_1/notebook/using-the-hc-sr04-sonar-sensor/) is used for back detection and the [LIDAR ToF sensor](https://www.adafruit.com/product/3317) for the front. The microcontroller is connected to the H-Bridge, which is then used to control two DC motors. 
 
 PI Set-Up:
 
