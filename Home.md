@@ -29,9 +29,16 @@ What a cool idea to control your robot car from a long distance? We created this
 | Power bank     | 1     | with 5V output for Pi and mbed |
 
 ## Schematic and Connection Guide
+* Connection Guide
+MBed Set-Up:
+Follow the schematic below to connect the electronics to the Mbed controller. Note that the SONAR sensor is used for back detection and the ToF LIDAR sensor for the front. The microcontroller is connected to the H-Bridge, which is then used to control two DC motors. 
+
+PI Set-Up:
+Attach a camera to Rasberry PI 4. Ensure the Mbed is connected to PI via USB serial port – this is the primary way for PI to control Mbed. Follow the instruction below for Rasberry PI set up on the software side. 
 * Schematic
 ![Screenshot 2023-05-03 214313](https://user-images.githubusercontent.com/76977158/236091428-9d7a3c52-1583-4ebf-b311-9eac2123d202.png)
-* Connection Guide
+
+
 
 ## Software Configuration Guide
 ### Setting up mbed
