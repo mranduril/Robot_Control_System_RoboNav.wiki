@@ -61,7 +61,7 @@ Make sure the Raspbian OS is installed in your Raspberry-Pi. You can access the 
 To see if the mbed is connected to the Pi, enter `ls /dev/ttyACM`. If you see something like `/dev/ttyACM0`, your mbed is connected to the Pi successfully.
 
 ### Setting up the server
-Clone this repository to your working directory using `git clone https://github.com/H-Anduril/ECE4180_Sp23_FinalProject.git`.
+Clone this repository to your working directory using `git clone https://github.com/H-Anduril/Robot_Control_System_RoboNav.git`.
 
 Install required libraries by entering `sudo pip3 install picamera opencv-python numpy flask flask-session digitalio pyserial`
 
