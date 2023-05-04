@@ -13,7 +13,7 @@
 * [Achievements and Future Directions](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/wiki#achievements-and-future-directions)
 
 ## Overview
-What a cool idea to control your robot car from anywhere? We created this Robot Control System which consists of a car that is able to move forward, backward, and turn left and right -- as what a car should do. Moreover, we add a camera and a web-based control app so that you will be able to control the car and know where your car is at a distance away from it. Also, a ToF distance sensor and a SONAR are provided to stop the car when it is about to hit some obstacles -- don't get too much fun!
+What a cool idea to control your robot car from anywhere? We created this Robot Control System which consists of a car that is able to move forward, backward, and turn left and right -- as what a car should do. Moreover, we add a camera and a web-based control app so that you will be able to control the car and know where your car is at a distance away from it. Also, a distance sensor and a SONAR are provided to stop the car when it is about to hit some obstacles -- don't get too much fun!
 
 ## Parts List
 * Lorem
@@ -23,3 +23,18 @@ What a cool idea to control your robot car from anywhere? We created this Robot 
 ## Schematic and Connection Guide
 * Sit
 * amit
+
+## Software Configuration Guide
+### Setting up mbed
+
+### Setting up the Raspberry-Pi
+Make sure the Raspbian OS is installed in your Raspberry-Pi. You can access the Raspberry Pi by connecting it to a monitor via an HDMI cable, using [VNC viewer](https://www.realvnc.com/en/connect/download/viewer/), using ssh, or any other methods. To get the server to work, your Pi and the device you use to access the controller must be connected to the same network.
+
+To see if the mbed is connected to the Pi, enter `ls /dev/ttyACM`. If you see something like `/dev/ttyACM0`, your mbed is connected to the Pi successfully.
+
+### Setting up the server
+Clone this repository to your working directory using `git clone https://github.com/H-Anduril/ECE4180_Sp23_FinalProject.git`.
+
+Install required libraries by entering `sudo pip3 install picamera opencv-python numpy flask flask-session digitalio pyserial`
+
+Run `ifconfig` 
