@@ -29,7 +29,7 @@ What a cool idea to control your robot car from a long distance? We created this
 | Power bank     | 1     | with 5V output for Pi and mbed |
 
 ## Schematic and Connection Guide
-###Connection Guide
+### Connection Guide
 
 MBed Set-Up:
 
@@ -39,7 +39,7 @@ PI Set-Up:
 
 Attach a camera to Rasberry PI 4. Ensure the Mbed is connected to PI via USB serial port – this is the primary way for PI to control Mbed. Follow the instruction below for Rasberry PI set up on the software side. 
 
-###Schematic
+### Schematic
 ![image](https://user-images.githubusercontent.com/76977158/236095342-4877f690-e5a0-46f3-82af-b5f8e9718a56.png)
 
 
