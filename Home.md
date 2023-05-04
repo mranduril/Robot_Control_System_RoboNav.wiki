@@ -79,7 +79,7 @@ If any of the command throws error like `port already in use`, change `port` par
 
 ## Source Code
 ### On mbed (make sure to include dependencies in this repo along with the following main code)
-```
+```c
 #include <stdio.h>
 #include "mbed.h"
 #include "rtos.h"
