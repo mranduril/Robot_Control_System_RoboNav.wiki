@@ -36,11 +36,11 @@ Overall, this project aims to build a versatile robot control system that can be
 
 MBed Setup:
 
-Follow the schematic below to connect the electronics to the Mbed controller. Note that the [SONAR sensor](https://os.mbed.com/users/4180_1/notebook/using-the-hc-sr04-sonar-sensor/) is used for back detection and the [LIDAR ToF sensor](https://www.adafruit.com/product/3317) for the front. The microcontroller is connected to the H-Bridge, which is then used to control two DC motors. 
+Follow the schematic below to connect the electronics to the Mbed controller. Mbed is powered by connecting a USB cable from the Raspberry Pi. Note that the [SONAR sensor](https://os.mbed.com/users/4180_1/notebook/using-the-hc-sr04-sonar-sensor/) is used for back detection and the [LIDAR ToF sensor](https://www.adafruit.com/product/3317) for the front. The microcontroller is connected to the H-Bridge, which is then used to control two DC motors. 
 
 PI Setup:
 
-Attach the Pi camera to Rasberry PI 4's CSI connector. Ensure the Mbed is connected to PI via USB serial port – this is the primary way for PI to control Mbed. Follow the instruction below for Rasberry PI set up on the software side. 
+Attach the Pi camera to Rasberry PI 4's CSI connector. Ensure the Mbed is connected to PI via USB serial port – this is the primary way for PI to control and power Mbed. Connect the power bank to supply power for the Raspberry Pi. Follow the instruction below for Rasberry PI set up on the software side. 
 
 ### Schematic
 <img width="1408" alt="Block Diagram" src="https://user-images.githubusercontent.com/54925336/236103868-e79b08c2-da1c-4ac0-91b4-c205ca14da4a.png">
