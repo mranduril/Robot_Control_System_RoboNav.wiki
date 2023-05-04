@@ -16,15 +16,17 @@
 What a cool idea to control your robot car from a long distance? We created this Robot Control System which consists of a car that is able to move forward, backward, and turn left and right -- as what a car should do. Moreover, we added a camera and a web-based control system that communicate with the robot through WIFI so that you will be able to control the car and know where your car is at a distance away from you. Also, a distance sensor and a SONAR are provided to stop the car when it is about to hit some obstacles -- we know you are excited, but still be careful!
 
 ## Parts List
-| Part Name            | Count | Comment |
-| -------------------- | ----- | ------- |
-| mbed LPC 1768        | 1     |         |
-| Raspberry Pi 4       | 1     |         |
-| Pi camera v2.1       | 1     |         |
-| Dual H-bridge        | 1     |         |
-| Gearbox motor        | 2     |         |
-| Sonar sensor HC-SR04 | 1     |         |
-| ToF sensor VL53L0X   | 1     |         |
+| Part Name      | Count | Comment   |
+| -------------- | ----- | --------- |
+| mbed           | 1     | LPC 1768  |
+| Raspberry Pi 4 | 1     |           |
+| Pi camera v2.1 | 1     |           |
+| Dual H-bridge  | 1     | tb6612fng |
+| Gearbox motor  | 2     | Dagu HiTech Ele - 140 RPM |
+| Sonar sensor   | 1     | HC-SR04   |
+| ToF sensor     | 1     | VL53L0X   |
+| Battery pack   | 1     | 4x1.5V AA batteries for motors and sensors |
+| Power bank     | 1     | with 5V output for Pi and mbed |
 
 ## Schematic and Connection Guide
 * Sit
