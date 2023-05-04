@@ -89,12 +89,15 @@ All required code are in [pi](https://github.com/H-Anduril/ECE4180_Sp23_FinalPro
 
 ## Summary and Future Direction
 The following are achieved in this project:
-* Collision detection
+* Effective front and back collision detection
+  * through LIDAR ToF and sonar sensors
 * Precise motion control with the web server
+  * functions including foward, backward, turn left, and turn right
+* Camera real-time streaming
 
 Further improvements may include:
 * Streaming with higher frame rate
   * consider using other smaller, efficient server backend
-* Keyboard support on web interface
 * Higher mobility
   * consider using four mecanum wheels to achieve omnidirectional motions
+* Keyboard support on web interface
