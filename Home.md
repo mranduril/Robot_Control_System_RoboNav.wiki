@@ -14,7 +14,7 @@
 
 ## Overview
 What a cool idea to control your robot car from a long distance? We created this Robot Control System which consists of a car that is able to move forward, backward, and turn left and right -- as what a car should do. Moreover, we added a camera and a web-based control system that communicate with the robot through WIFI so that you will be able to control the car and know where your car is at a distance away from you. Also, a distance sensor and a SONAR are provided to stop the car when it is about to hit some obstacles -- we know you are excited, but still be careful!
-
+｜ :-------------------------:|:-------------------------:
 ![](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/blob/main/RoboCar.png)  |  ![](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/blob/main/Block%20Diagram.png)
 
 
@@ -76,4 +76,5 @@ To run the robot control system, open two terminal windows. Run `python3 camera_
 
 If any of the command throws error like `port already in use`, change `port` parameter in `camera_server.py` line 53 under `start_server()` and `robot_server.py` line 39 under `start_server()` to something else, such as `port=5000`.
 
-
+### Demo
+[Collision detection and navigation demonstration video](https://youtu.be/rGJE9L_R20w)
