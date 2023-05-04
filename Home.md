@@ -75,4 +75,5 @@ To run the robot control system, open two terminal windows. Run `python3 camera_
 
 If any of the command throws error like `port already in use`, change `port` parameter in `camera_server.py` line 53 under `start_server()` and `robot_server.py` line 39 under `start_server()` to something else, such as `port=5000`.
 
-
+### Demo
+[Collision detection and navigation demonstration video](https://youtu.be/rGJE9L_R20w)
