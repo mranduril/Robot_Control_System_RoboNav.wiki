@@ -93,5 +93,6 @@ The following are achieved in this project:
 
 Further improvements may include:
 * Streaming with higher frame rate
-* Keyboard support
-* Multi-platform support
+  * consider using other smaller, efficient server backend
+* Keyboard support on web interface
+* Multi-platform support on phones and tablets
