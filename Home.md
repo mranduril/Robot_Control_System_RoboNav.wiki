@@ -88,3 +88,10 @@ All required code are in [Mbed Code](https://github.com/H-Anduril/ECE4180_Sp23_F
 Files include `camera_control.py`, `camera_server.py`, `robot_control.py`, `robot_server.py`, `webcamvideostream.py`, and the `static` and `template` folders in the [repo](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject).
 
 ## Summary and Future Direction
+The following are achieved in this project:
+* 
+
+Further improvements may include:
+* Streaming with higher frame rate
+* Keyboard support
+* Multi-platform support
