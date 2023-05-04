@@ -21,7 +21,7 @@ Overall, this project aims to build a versatile robot control system that can be
 ## Parts List
 | Part Name      | Count | Comment   |
 | -------------- | ----- | --------- |
-| mbed           | 1     | LPC 1768  |
+| Mbed           | 1     | LPC 1768  |
 | Raspberry Pi 4 | 1     |           |
 | Pi camera v2.1 | 1     |           |
 | Dual H-bridge  | 1     | TB6612FNG |
@@ -38,9 +38,9 @@ MBed Setup:
 
 Follow the schematic below to connect the electronics to the Mbed controller. Mbed is powered by connecting a USB cable from the Raspberry Pi. Note that the [SONAR sensor](https://os.mbed.com/users/4180_1/notebook/using-the-hc-sr04-sonar-sensor/) is used for back detection and the [LIDAR ToF sensor](https://www.adafruit.com/product/3317) for the front. The microcontroller is connected to the H-Bridge, which is then used to control two DC motors. 
 
-PI Setup:
+Raspberry Pi Setup:
 
-Attach the Pi camera to Rasberry PI 4's CSI connector. Ensure the Mbed is connected to PI via USB serial port – this is the primary way for PI to control and power Mbed. Connect the power bank to supply power for the Raspberry Pi. Follow the instruction below for Rasberry PI set up on the software side. 
+Attach the Pi camera to Rasberry Pi 4's CSI connector. Ensure the Mbed is connected to Pi via USB serial port – this is the primary way for Pi to control and power Mbed. Connect the power bank to supply power for the Raspberry Pi. Follow the instruction below for Rasberry Pi set up on the software side. 
 
 ### Schematic
 <img width="1408" alt="Block Diagram" src="https://user-images.githubusercontent.com/54925336/236103868-e79b08c2-da1c-4ac0-91b4-c205ca14da4a.png">
@@ -58,7 +58,7 @@ Make sure to double-check that the .bin file has been downloaded to your Mbed be
 ### Setting up the Raspberry-Pi
 Make sure the Raspbian OS is installed in your Raspberry-Pi. You can access the Raspberry Pi by connecting it to a monitor via an HDMI cable, using [VNC viewer](https://www.realvnc.com/en/connect/download/viewer/), using ssh, or any other methods. To get the server to work, your Pi and the device you use to access the controller must be connected to the same network.
 
-To see if the mbed is connected to the Pi, enter `ls /dev/ttyACM`. If you see something like `/dev/ttyACM0`, your mbed is connected to the Pi successfully.
+To see if the mbed is connected to the Pi, enter `ls /dev/ttyACM`. If you see something like `/dev/ttyACM0`, your mbed is connected to the Pi successfully. If you found out the device id is something else by plugging and unplugging Mbed, you also may change the port in [`robot_control.py`](https://github.com/H-Anduril/Robot_Control_System_RoboNav/blob/main/pi/robot_control.py).
 
 ### Setting up the server
 Clone this repository to your working directory using `git clone https://github.com/H-Anduril/Robot_Control_System_RoboNav.git`.
