@@ -82,7 +82,7 @@ If any of the command throws error like `port already in use`, change `port` par
 
 ## Source Code
 ### On mbed
-All required code are in [Mbed Code](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/tree/main/Mbed%20Code) folder. You can use online Keil Studio to open the project.
+All required code are in [Mbed Code](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/tree/main/Mbed%20Code) folder. You can use online Keil Studio to open it.
 
 ### On raspberry pi
 All required code are in [pi](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/tree/main/pi) folder.
