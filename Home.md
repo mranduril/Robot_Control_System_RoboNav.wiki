@@ -29,8 +29,9 @@ What a cool idea to control your robot car from a long distance? We created this
 | Power bank     | 1     | with 5V output for Pi and mbed |
 
 ## Schematic and Connection Guide
-* Sit
-* amit
+* Schematic
+![Screenshot 2023-05-03 214313](https://user-images.githubusercontent.com/76977158/236091428-9d7a3c52-1583-4ebf-b311-9eac2123d202.png)
+* Connection Guide
 
 ## Software Configuration Guide
 ### Setting up mbed
