@@ -45,7 +45,7 @@ Attach the Pi camera to Rasberry PI 4's CSI connector. Ensure the Mbed is connec
 ### Schematic
 <img width="1408" alt="Block Diagram" src="https://user-images.githubusercontent.com/54925336/236103868-e79b08c2-da1c-4ac0-91b4-c205ca14da4a.png">
 
-![image](https://user-images.githubusercontent.com/76977158/236107656-233329ed-631a-41b8-b230-1f97083dfc3e.png)
+![image](https://user-images.githubusercontent.com/76977158/236108354-48ddecd8-da30-41fc-a845-4bd856eebb52.png)
 
 
 
