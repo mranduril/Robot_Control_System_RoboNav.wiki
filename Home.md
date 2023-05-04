@@ -13,7 +13,7 @@
 * [Achievements and Future Directions](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/wiki#achievements-and-future-directions)
 
 ## Overview
-What a cool idea to control your robot car from a long distance? We created this Robot Control System which allows the user to control a robot car moving in every directions by utilizing a MBed microcontroller to control a dual H-bridge, which is responsible for controlling two DC motors. Moreover, a Raspberry Pi 4 is used to connect the system to a web server, allowing the user to control the robot on a webpage while viewing a camera display that is attached to the PI. Also, the robot is equipped with both a sonar sensor and a Lidar sensor at the back and front to detect obstacles and prevent collisions. 
+What a cool idea to control your robot car from a long distance? We created this Robot Control System which allows the user to control a robot car moving in every directions by utilizing a MBed microcontroller to control a dual H-bridge, which is responsible for controlling two DC motors. Moreover, a Raspberry Pi 4 is used to connect the system to a web server, allowing the user to control the robot on a webpage while viewing a camera display that is attached to the PI. Also, the robot is equipped with both a sonar sensor and a ToF sensor at the back and front to detect obstacles and prevent collisions. 
 
 Overall, this project aims to build a versatile robot control system that can be used in a variety of real-world applications. The use of a Raspberry Pi allows for receiving data over internet, making it possible to remotely control the robot and monitor its activities. The inclusion of collision detection sensors ensures the safety of the robot and any surrounding objects. Hope you are excited to explore this project in details!
 
@@ -36,7 +36,7 @@ Overall, this project aims to build a versatile robot control system that can be
 
 MBed Setup:
 
-Follow the schematic below to connect the electronics to the Mbed controller. Mbed is powered by connecting a USB cable from the Raspberry Pi. Note that the [SONAR sensor](https://os.mbed.com/users/4180_1/notebook/using-the-hc-sr04-sonar-sensor/) is used for back detection and the [LIDAR ToF sensor](https://www.adafruit.com/product/3317) for the front. The microcontroller is connected to the H-Bridge, which is then used to control two DC motors. 
+Follow the schematic below to connect the electronics to the Mbed controller. Mbed is powered by connecting a USB cable from the Raspberry Pi. Note that the [SONAR sensor](https://os.mbed.com/users/4180_1/notebook/using-the-hc-sr04-sonar-sensor/) is used for back detection and the [ToF sensor](https://www.adafruit.com/product/3317) for the front. The microcontroller is connected to the H-Bridge, which is then used to control two DC motors. 
 
 Raspberry Pi Setup:
 
@@ -90,9 +90,9 @@ All required code are in the [pi](https://github.com/H-Anduril/ECE4180_Sp23_Fina
 ## Achievements and Future Directions
 The following are achieved in this project:
 * Effective front and back collision detection
-  * through LIDAR ToF and sonar sensors
+  * through ToF and sonar sensors
 * Precise motion control with the web server
-  * functions including foward, backward, turn left, and turn right
+  * functions include foward, backward, turn left, and turn right
 * Camera real-time streaming
 
 Further improvements may include:
