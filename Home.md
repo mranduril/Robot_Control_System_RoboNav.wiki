@@ -45,4 +45,4 @@ In this case, the IP address we'll be using is `192.168.88.213`.
 The main control scripts are `robot_control.py` and `camera_control.py`. `robot_control.py` sends control signals to mbed and `camera_control.py` hosts the video livestream. `camera_server.py` and `robot_server.py` are the servers that support the control scripts.
 In `camera_server.py line 53` and `robot_server.py line 39`, update the parameter `host='0.0.0.0'` with the IP you retrieved from the outputs of `ifconfig`. In our example, this parameter will be updated to `host=192.168.88.213`.
 
-
+To run the robot control system, open two terminal windows. Run `python3 camera_control.py` in one termial and `python3 robot_control.py` in the other. Then, go to `your_ip_address:8000` in a browser window to access the robot controller, and go to `your_ip_address:8080` in another browser window to access the livestream from the car. `your_ip_address` is the IP address you found after running `ifconfig`.
