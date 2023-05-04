@@ -6,7 +6,7 @@
 ## Table of Content
 * [Overview](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/wiki#overview)
 * [Parts List](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/wiki#parts-list)
-* [Schematic and Connection Guide](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/wiki#schematic-and-connection-guide)
+* [Hardware Setup Guide](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/wiki#Hardware-Setup-Guide)
 * [Software Configuration Guide](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/wiki#software-configuration-guide)
 * [Demo](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/wiki#demo)
 * [Source Code](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/wiki#source-code)
