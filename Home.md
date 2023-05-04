@@ -96,4 +96,5 @@ Further improvements may include:
 * Streaming with higher frame rate
   * consider using other smaller, efficient server backend
 * Keyboard support on web interface
-* Multi-platform support on phones and tablets
+* Higher mobility
+  * consider using four mecanum wheels to achieve omnidirectional motions
