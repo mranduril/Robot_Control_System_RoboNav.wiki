@@ -13,7 +13,9 @@
 * [Achievements and Future Directions](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/wiki#achievements-and-future-directions)
 
 ## Overview
-What a cool idea to control your robot car from a long distance? We created this Robot Control System which consists of a car that is able to move forward, backward, and turn left and right -- as what a car should do. Moreover, we added a camera and a web-based control system that communicate with the robot through WIFI so that you will be able to control the car and know where your car is at a distance away from you. Also, a distance sensor and a SONAR are provided to stop the car when it is about to hit some obstacles -- we know you are excited, but still be careful!
+What a cool idea to control your robot car from a long distance? We created this Robot Control System which allows the user to control a robot car moving in every directions by utilizing a MBed microcontroller to control a dual H-bridge, which is responsible for controlling two DC motors. Moreover, a Raspberry Pi 4 is used to connect the system to a web server, allowing the user to control the robot on a webpage while viewing a camera display that is attached to the PI. Also, the robot is equipped with both a sonar sensor and a Lidar sensor at the back and front to detect obstacles and prevent collisions. 
+
+Overall, this project aims to build a versatile robot control system that can be used in a variety of real-world applications. The use of a Raspberry Pi allows for receiving data over internet, making it possible to remotely control the robot and monitor its activities. The inclusion of collision detection sensors ensures the safety of the robot and any surrounding objects. Hope you are excited to explore this project in details!
 
 ![WechatIMG187](https://user-images.githubusercontent.com/60567905/236096983-65947c88-3b56-44c8-8eab-8b3f85386cf8.png) 
 ## Parts List
