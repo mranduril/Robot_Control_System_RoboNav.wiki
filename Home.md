@@ -21,7 +21,7 @@ What a cool idea to control your robot car from a long distance? We created this
 | mbed           | 1     | LPC 1768  |
 | Raspberry Pi 4 | 1     |           |
 | Pi camera v2.1 | 1     |           |
-| Dual H-bridge  | 1     | tb6612fng |
+| Dual H-bridge  | 1     | TB6612FNG |
 | Gearbox motor  | 2     | Dagu HiTech Ele - 140 RPM |
 | Sonar sensor   | 1     | HC-SR04   |
 | ToF sensor     | 1     | VL53L0X   |
