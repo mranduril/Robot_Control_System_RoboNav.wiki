@@ -39,6 +39,7 @@ Install required libraries by entering `sudo pip3 install picamera opencv-python
 
 Run `ifconfig` to look up the Pi's IP address. Since we are connecting through WIFI, look in the part labelled 'wlan'.
 ![image](https://user-images.githubusercontent.com/64944847/236088535-a3231220-343c-435e-8713-dd0d501dd3f4.png)
+
 In this case, the IP address we'll be using is `192.168.88.213`.
 
 The main control scripts are `robot_control.py` and `camera_control.py`. `robot_control.py` sends control signals to mbed and `camera_control.py` hosts the video livestream. `camera_server.py` and `robot_server.py` are the servers that support the control scripts.
