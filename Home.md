@@ -13,7 +13,7 @@
 * [Achievements and Future Directions](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/wiki#achievements-and-future-directions)
 
 ## Overview
-What a cool idea to control your robot car from anywhere? We created this Robot Control System which consists of a car that is able to move forward, backward, and turn left and right -- as what a car should do. Moreover, we add a camera and a web-based control app so that you will be able to control the car and know where your car is at a distance away from it. Also, a distance sensor and a SONAR are provided to stop the car when it is about to hit some obstacles -- don't get too much fun!
+What a cool idea to control your robot car from anywhere? We created this Robot Control System which consists of a car that is able to move forward, backward, and turn left and right -- as what a car should do. Moreover, we add a camera and a web-based control app so that you will be able to control the car and know where your car is at a distance away from it. Also, a ToF distance sensor and a SONAR are provided to stop the car when it is about to hit some obstacles -- don't get too much fun!
 
 ## Parts List
 * Lorem
