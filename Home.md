@@ -33,11 +33,11 @@ What a cool idea to control your robot car from a long distance? We created this
 ## Hardware Setup Guide
 ### Connection Guide
 
-MBed Set-Up:
+MBed Setup:
 
 Follow the schematic below to connect the electronics to the Mbed controller. Note that the [SONAR sensor](https://os.mbed.com/users/4180_1/notebook/using-the-hc-sr04-sonar-sensor/) is used for back detection and the [LIDAR ToF sensor](https://www.adafruit.com/product/3317) for the front. The microcontroller is connected to the H-Bridge, which is then used to control two DC motors. 
 
-PI Set-Up:
+PI Setup:
 
 Attach a camera to Rasberry PI 4. Ensure the Mbed is connected to PI via USB serial port – this is the primary way for PI to control Mbed. Follow the instruction below for Rasberry PI set up on the software side. 
 
