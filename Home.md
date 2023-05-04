@@ -16,6 +16,8 @@
 What a cool idea to control your robot car from a long distance? We created this Robot Control System which consists of a car that is able to move forward, backward, and turn left and right -- as what a car should do. Moreover, we added a camera and a web-based control system that communicate with the robot through WIFI so that you will be able to control the car and know where your car is at a distance away from you. Also, a distance sensor and a SONAR are provided to stop the car when it is about to hit some obstacles -- we know you are excited, but still be careful!
 ｜ :-------------------------:|:-------------------------:
 ![](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/blob/main/RoboCar.png)  |  ![](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/blob/main/Block%20Diagram.png)
+![RoboCar](https://user-images.githubusercontent.com/54925336/236100559-6543d326-d86f-44c4-8b03-c2339ee423fb.png)
+<img width="1408" alt="Block Diagram" src="https://user-images.githubusercontent.com/54925336/236100599-b4729335-fc90-4cd4-8073-a69cdd5022f1.png">
 
 
 
