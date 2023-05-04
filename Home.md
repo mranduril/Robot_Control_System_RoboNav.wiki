@@ -41,8 +41,8 @@ PI Setup:
 Attach the Pi camera to Rasberry PI 4's CSI connector. Ensure the Mbed is connected to PI via USB serial port – this is the primary way for PI to control Mbed. Follow the instruction below for Rasberry PI set up on the software side. 
 
 ### Schematic
+<img width="1408" alt="Block Diagram" src="https://user-images.githubusercontent.com/54925336/236103868-e79b08c2-da1c-4ac0-91b4-c205ca14da4a.png">
 
-![](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/commit/1f35c8523cf900ddcfe0d74a4b10a3338e31c347)
 ![image](https://user-images.githubusercontent.com/76977158/236095342-4877f690-e5a0-46f3-82af-b5f8e9718a56.png)
 
 
