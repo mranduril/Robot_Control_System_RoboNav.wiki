@@ -38,3 +38,9 @@ Clone this repository to your working directory using `git clone https://github.
 Install required libraries by entering `sudo pip3 install picamera opencv-python numpy flask flask-session digitalio pyserial`
 
 Run `ifconfig` to look up the Pi's IP address. Since we are connecting through WIFI, look in the part labelled 'wlan'.
+
+(NEED A SCREENSHOT HERE)
+
+The main control scripts are `robot_control.py` and `camera_control.py`. `robot_control.py` sends control signals to mbed and `camera_control.py` hosts the video livestream.
+In `camera_server.py line 53` and `robot_server.py line 39`, update the parameter `host='0.0.0.0'` with the IP you retrieved from the outputs of `ifconfig`. 
+![image](https://user-images.githubusercontent.com/64944847/236088535-a3231220-343c-435e-8713-dd0d501dd3f4.png)
