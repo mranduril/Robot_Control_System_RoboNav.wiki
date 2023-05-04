@@ -89,7 +89,8 @@ All required code are in [pi](https://github.com/H-Anduril/ECE4180_Sp23_FinalPro
 
 ## Summary and Future Direction
 The following are achieved in this project:
-* 
+* Collision detection
+* Precise motion control with the web server
 
 Further improvements may include:
 * Streaming with higher frame rate
