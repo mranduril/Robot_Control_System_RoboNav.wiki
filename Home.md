@@ -77,7 +77,7 @@ If any of the command throws error like `port already in use`, change `port` par
 [Collision detection and navigation demonstration video](https://youtu.be/rGJE9L_R20w)
 
 ## Source Code
-### On mbed (make sure to include dependencies in this repo along with the following main code)
+All required code are in [Mbed Code](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/tree/main/Mbed%20Code) folder.
 
 ### On raspberry pi
 
