@@ -15,7 +15,7 @@
 ## Overview
 What a cool idea to control your robot car from a long distance? We created this Robot Control System which consists of a car that is able to move forward, backward, and turn left and right -- as what a car should do. Moreover, we added a camera and a web-based control system that communicate with the robot through WIFI so that you will be able to control the car and know where your car is at a distance away from you. Also, a distance sensor and a SONAR are provided to stop the car when it is about to hit some obstacles -- we know you are excited, but still be careful!
 
-![WechatIMG187](https://user-images.githubusercontent.com/60567905/236096983-65947c88-3b56-44c8-8eab-8b3f85386cf8.png) <img width="1408" alt="Block Diagram" src="https://user-images.githubusercontent.com/54925336/236102818-c6980bc1-23cd-4690-8384-2687b37118f9.png">
+![WechatIMG187](https://user-images.githubusercontent.com/60567905/236096983-65947c88-3b56-44c8-8eab-8b3f85386cf8.png) 
 ## Parts List
 | Part Name      | Count | Comment   |
 | -------------- | ----- | --------- |
@@ -41,6 +41,7 @@ PI Setup:
 Attach the Pi camera to Rasberry PI 4's CSI connector. Ensure the Mbed is connected to PI via USB serial port – this is the primary way for PI to control Mbed. Follow the instruction below for Rasberry PI set up on the software side. 
 
 ### Schematic
+<img width="1408" alt="Block Diagram" src="https://user-images.githubusercontent.com/54925336/236102818-c6980bc1-23cd-4690-8384-2687b37118f9.png">
 ![image](https://user-images.githubusercontent.com/76977158/236095342-4877f690-e5a0-46f3-82af-b5f8e9718a56.png)
 
 
