@@ -75,10 +75,9 @@ In `camera_server.py` line 53 under `start_server()` and `robot_server.py` line 
 
 To run the robot control system, open two terminal windows. Run `python3 camera_control.py` in one termial and `python3 robot_control.py` in the other. Then, go to `your_ip_address:8000` in a browser window to access the robot controller, and go to `your_ip_address:8080` in another browser window to access the livestream from the car. `your_ip_address` is the IP address you found after running `ifconfig`.
 
-If any of the command throws error like `port already in use`, change `port` parameter in `camera_server.py` line 53 under `start_server()` and `robot_server.py` line 39 under `start_server()` to something else, such as `port=5000`.
-
 <img width="1583" alt="image" src="https://user-images.githubusercontent.com/60567905/236109706-e7c34439-893d-4c4b-b768-6116358316f5.png">
 
+If any of the command throws error like `port already in use`, change `port` parameter in `camera_server.py` line 53 under `start_server()` and `robot_server.py` line 39 under `start_server()` to something else, such as `port=5000`.
 
 ## Demo
 [Collision detection and navigation demonstration video](https://youtu.be/rGJE9L_R20w)
