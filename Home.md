@@ -4,8 +4,8 @@
 #### Final Project for ECE 4180: Embedded Systems Design
 
 ## Table of Content
-* Overview
-* Parts List
+* [Overview](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/wiki#overview)
+* [Parts List](https://github.com/H-Anduril/ECE4180_Sp23_FinalProject/wiki#parts_list)
 * Schematic and Connection Guide
 * Software Configuration Guide
 * Demo
