@@ -1,5 +1,5 @@
 # Robot Control System (aka RoboNav)
-#### Team Members: Hanran Wu, Yuhan Li, Jiacheng Zhang, Bozhou Lu
+#### Team Members: Hanran Wu, Bozhou Lu, Yuhan Li, Jiacheng Zhang
 #### Georgia Institute of Technology
 #### Final Project for ECE 4180: Embedded Systems Design
 
